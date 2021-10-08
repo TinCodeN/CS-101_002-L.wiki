@@ -8,3 +8,6 @@ screen shots:
 
 ![](https://github.com/TinCodeN/CS-101_002-L/blob/main/Assign_4/Screen%20shots/code%202.png)
 
+![](https://github.com/TinCodeN/CS-101_002-L/blob/main/Assign_4/Screen%20shots/code%203.png)
+
+
