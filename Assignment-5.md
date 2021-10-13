@@ -1,0 +1,3 @@
+Screen Shots
+
+![](https://github.com/TinCodeN/CS-101_002-L/blob/main/Assign_5/Screen%20shots/code1.png)
