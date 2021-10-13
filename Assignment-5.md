@@ -8,3 +8,5 @@ Code Screen Shots
 
 Output Screen Shots
 
+![](https://github.com/TinCodeN/CS-101_002-L/blob/main/Assign_5/Screen%20shots/output1.png)
+
